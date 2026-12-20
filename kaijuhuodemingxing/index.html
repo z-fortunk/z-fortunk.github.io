@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开局获得明星奴隶系统_娱乐互动平台_明星奴隶系统玩法</title>
+<meta name="description" content="开局获得明星奴隶系统是一套娱乐向明星互动玩法与资讯展示平台，提供明星奴隶系统玩法解析、角色图鉴、每日任务与榜单追踪，内容实用可读。">
+<meta name="keywords" content="开局获得明星奴隶系统,明星奴隶系统,娱乐互动平台,系统玩法,角色图鉴">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="开局获得明星奴隶系统">
+<meta property="og:description" content="开局获得明星奴隶系统，娱乐向明星互动玩法与资讯展示平台，玩法解析与角色图鉴一站浏览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#f4f2fb;
+  --bg-alt:#ffffff;
+  --ink:#1b1a2b;
+  --ink-soft:#4a4763;
+  --brand:#5b3df5;
+  --brand-deep:#3a22c9;
+  --accent:#ff7a4d;
+  --accent-soft:#ffe6dd;
+  --line:#e3def5;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,40,170,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.01em;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#8f6bff 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover{background:var(--bg);color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,122,77,.28),transparent 60%),
+    radial-gradient(760px 420px at 6% 110%,rgba(91,61,245,.30),transparent 60%),
+    linear-gradient(160deg,#241a68,#3a22c9 45%,#5b3df5 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.2;margin:.5rem 0 .8rem;font-weight:800;
+  letter-spacing:-.01em;
+}
+.hero p{color:#e6e1ff;font-size:clamp(.95rem,1.6vw,1.08rem);margin:0 0 1.4rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;color:#fff;
+}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:#7dffb2;box-shadow:0 0 0 4px rgba(125,255,178,.2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1206;box-shadow:0 10px 24px rgba(255,122,77,.4)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#ff9166}
+.btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{margin-top:.7rem;font-size:.84rem;color:#ded8ff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.4rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.6rem .7rem;text-align:center}
+.hero-stats b{display:block;font-size:1.15rem;color:#fff}
+.hero-stats span{font-size:.76rem;color:#d6cfff}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:.2rem 0 .5rem;font-weight:800;letter-spacing:-.01em}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand-deep);background:#eae5ff;padding:.25rem .7rem;border-radius:999px;text-transform:uppercase;
+}
+.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Feature grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:#cdc2ff;box-shadow:0 16px 34px rgba(60,40,170,.16)}
+.card h3{margin:.5rem 0 .4rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(140deg,#efeaff,#e4dcff);color:var(--brand-deep);
+}
+.card.highlight{background:linear-gradient(160deg,#fff,#f6f2ff);border-color:#d8cdff}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(91,61,245,.14)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.86rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+.empty{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Roster cards */
+.roster{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.person:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(60,40,170,.16)}
+.person-img{position:relative;aspect-ratio:16/10;background:#eae5ff;overflow:hidden}
+.person-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.person:hover .person-img img{transform:scale(1.05)}
+.person-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,26,43,.72);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.person-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.person-body h3{margin:0;font-size:1.02rem}
+.person-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.person-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.2rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.35rem .75rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;transition:all .16s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:#c14a1c}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8430f}
+.fav-btn{
+  border:none;background:none;cursor:pointer;font-size:1.05rem;line-height:1;
+  color:#b9b3d6;transition:transform .16s ease,color .16s ease;
+}
+.fav-btn.on{color:var(--accent);transform:scale(1.12)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;counter-reset:s}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem 1rem;box-shadow:var(--shadow);
+  transition:border-color .2s ease,transform .2s ease;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:10px;margin-bottom:.6rem;
+  background:linear-gradient(140deg,var(--brand),#8f6bff);color:#fff;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:.1rem 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Timeline / news */
+.feed{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.news time{font-size:.78rem;color:var(--brand-deep);font-weight:700}
+.news h3{margin:.25rem 0 .4rem;font-size:1rem}
+.news p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{background:#faf8ff}
+.qa button .arrow{transition:transform .2s ease;color:var(--brand);font-weight:800}
+.qa.open button .arrow{transform:rotate(90deg)}
+.qa .answer{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.qa.open .answer{max-height:420px}
+.qa .answer p{margin:0;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* Share bar */
+.share-panel{
+  background:linear-gradient(150deg,#241a68,#3a22c9);
+  border-radius:24px;padding:clamp(1.4rem,3.5vw,2.4rem);color:#fff;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.share-panel h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.share-panel p{color:#ddd6ff;margin:0 0 1rem;font-size:.95rem}
+.share-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.share-actions button{
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;
+  padding:.6rem 1.1rem;border-radius:999px;font-weight:700;font-size:.9rem;cursor:pointer;
+  transition:background .18s ease,transform .18s ease;
+}
+.share-actions button:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.form-row input::placeholder{color:#c9c1f5}
+.form-row input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.form-note{font-size:.79rem;color:#c9c1f5;margin:.55rem 0 0}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1b1a2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,16,48,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-card h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-card p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .8rem}
+.modal-close{
+  position:absolute;right:.9rem;top:.8rem;border:none;background:#f1eefe;color:var(--ink);
+  width:34px;height:34px;border-radius:50%;font-size:1.05rem;cursor:pointer;
+}
+.modal-close:hover{background:#e2dbff}
+
+/* Footer */
+.site-footer{background:#151233;color:#c9c3ea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;color:#b5aede}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#c9c3ea;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9c95c6;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,61,245,.42);opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .roster{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .share-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 1rem 1rem;box-shadow:0 12px 26px rgba(60,40,170,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2,.roster,.feed,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo span{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="开局获得明星奴隶系统 首页">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      <span>开局获得明星奴隶系统</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#overview">系统概览</a></li>
+        <li><a href="#roster">角色图鉴</a></li>
+        <li><a href="#play">玩法步骤</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>娱乐互动体验 · 每日更新</span>
+        <h1>开局获得明星奴隶系统，开启属于你的明星互动新玩法</h1>
+        <p>开局获得明星奴隶系统是一套以娱乐互动为核心的明星养成体验：从登场抽取、属性培养到舞台挑战，每一步都有清晰反馈。网站整理了系统玩法解析、角色图鉴、每日任务与榜单追踪，帮助新玩家在十分钟内看懂规则、玩出节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roster">查看角色图鉴</a>
+          <a class="btn btn-ghost" href="#play">了解玩法步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>48</b><span>可养成角色</span></div>
+          <div><b>12</b><span>玩法关卡</span></div>
+          <div><b>9.4</b><span>综合体验评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="开局获得明星奴隶系统舞台灯光下的明星演出场景" loading="lazy">
+        <figcaption>舞台与镜头是开局获得明星奴隶系统的主要玩法场景，角色在演出中获得成长。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">System Overview</span>
+        <h2>系统概览：明星奴隶系统到底怎么玩</h2>
+        <p>开局获得明星奴隶系统以“抽取—培养—挑战—反馈”为核心循环，界面轻量、规则直观，适合碎片时间体验。以下四个维度构成了整套玩法的骨架。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <h3>上手门槛低</h3>
+          <p>首次进入即完成抽取，系统会自动分配初始属性与推荐关卡。新手无需理解复杂数值，也能在前三分钟内完成一次完整演出，直观看到成长结果。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📈</div>
+          <h3>成长反馈清晰</h3>
+          <p>每次培养都会产生可见数值变化，舞台评分、粉丝热度与技能熟练度同步刷新，避免长时间等待带来的疲惫感，让每一步投入都有回应。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎭</div>
+          <h3>角色设定丰富</h3>
+          <p>角色分为舞台型、镜头型、音乐型与话题型四大方向，各有独立技能树与专属事件。不同组合会触发差异化剧情，重复游玩依然有新鲜感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🏆</div>
+          <h3>榜单与每日任务</h3>
+          <p>每日任务提供稳定资源来源，周榜则展示玩家间的培养效率对比。榜单不设强制竞争，更像一面镜子，帮助你调整培养路线。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>互动与分享</h3>
+          <p>支持收藏角色、查看他人配队思路与一键分享战绩。分享内容是图文卡片，便于在社交场景中讨论培养策略，形成轻量社区氛围。</p>
+        </article>
+        <article class="card highlight">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>内容结构透明</h3>
+          <p>系统将所有概率与规则集中展示，不设置隐藏条件。玩家可以提前规划资源分配，这也是娱乐互动平台能够长期积累口碑的基础。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="roster">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Character Archive</span>
+        <h2>角色图鉴：明星奴隶系统可培养对象一览</h2>
+        <p>以下角色覆盖不同方向与稀有度，点击分类标签或输入名称即可筛选。每条记录包含定位说明、擅长场景与推荐培养路线，收藏后可随时回看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="rosterSearch" placeholder="搜索角色名称或方向，例如：舞台、镜头" aria-label="搜索角色图鉴">
+        </div>
+        <div class="chips" id="rosterChips" role="group" aria-label="角色分类筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="舞台">舞台</button>
+          <button class="chip" data-cat="镜头">镜头</button>
+          <button class="chip" data-cat="音乐">音乐</button>
+          <button class="chip" data-cat="话题">话题</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount">共显示 9 位角色</p>
+
+      <div class="roster" id="rosterList">
+        <article class="person" data-cat="舞台" data-name="凌昭 舞台">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统舞台型角色凌昭的演出定妆照" loading="lazy">
+            <span class="person-tag">舞台型</span>
+          </div>
+          <div class="person-body">
+            <h3>凌昭</h3>
+            <p>舞台爆发力顶尖，适合冲刺大型演出与高难度关卡。技能树偏向连击增益，前期资源投入回报明显。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>1284</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏凌昭">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="镜头" data-name="沈砚 镜头">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1502767089025-6572583495b9?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统镜头型角色沈砚的剧照风格形象" loading="lazy">
+            <span class="person-tag">镜头型</span>
+          </div>
+          <div class="person-body">
+            <h3>沈砚</h3>
+            <p>擅长情绪表达与镜头调度，剧情类关卡表现稳定。适合需要细腻演绎的场景，后期可解锁专属剧情线。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>962</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏沈砚">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="音乐" data-name="白栖 音乐">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统音乐型角色白栖的录音室场景" loading="lazy">
+            <span class="person-tag">音乐型</span>
+          </div>
+          <div class="person-body">
+            <h3>白栖</h3>
+            <p>音域宽广且节奏感强，录音类玩法效率最高。培养路线以曲库扩充为主，适合喜欢收集与解锁内容的玩家。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>1105</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏白栖">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="话题" data-name="苏慕 话题">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统话题型角色苏慕的时尚大片形象" loading="lazy">
+            <span class="person-tag">话题型</span>
+          </div>
+          <div class="person-body">
+            <h3>苏慕</h3>
+            <p>自带热度加成，综艺与话题向关卡优势明显。适合快速积累资源，但需要搭配稳定角色平衡节奏。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>874</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏苏慕">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="舞台" data-name="顾行川 舞台">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统舞台型角色顾行川的演唱会高光瞬间" loading="lazy">
+            <span class="person-tag">舞台型</span>
+          </div>
+          <div class="person-body">
+            <h3>顾行川</h3>
+            <p>耐压强、续航长，适合连续挑战高消耗关卡。技能偏向减伤与稳定输出，是长线培养的可靠选择。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>731</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏顾行川">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="镜头" data-name="温晚 镜头">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统镜头型角色温晚的影视拍摄现场" loading="lazy">
+            <span class="person-tag">镜头型</span>
+          </div>
+          <div class="person-body">
+            <h3>温晚</h3>
+            <p>擅长改编与临场应变，在多变的关卡机制中表现灵活。培养路线可兼顾剧情与演出，泛用性较高。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>648</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏温晚">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="音乐" data-name="林听 音乐">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统音乐型角色林听的现场演奏画面" loading="lazy">
+            <span class="person-tag">音乐型</span>
+          </div>
+          <div class="person-body">
+            <h3>林听</h3>
+            <p>器乐专精，团队副本中提供增益光环。适合与舞台型角色搭配，形成输出与辅助兼顾的稳定阵容。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>592</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏林听">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="话题" data-name="程夏 话题">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统话题型角色程夏的杂志封面风格照片" loading="lazy">
+            <span class="person-tag">话题型</span>
+          </div>
+          <div class="person-body">
+            <h3>程夏</h3>
+            <p>擅长制造话题与联动事件，解锁隐藏关卡效率高。搭配不同角色可触发特殊对话，适合剧情探索型玩家。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>503</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏程夏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-cat="舞台" data-name="江野 舞台">
+          <div class="person-img">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="开局获得明星奴隶系统舞台型角色江野的灯光舞台表演" loading="lazy">
+            <span class="person-tag">舞台型</span>
+          </div>
+          <div class="person-body">
+            <h3>江野</h3>
+            <p>爆发上限高，对操作节奏要求也高。熟练掌握技能释放顺序后，可在大场面关卡中取得亮眼成绩。</p>
+            <div class="person-meta">
+              <button class="like-btn" type="button">👍 点赞 <b>468</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏江野">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="rosterEmpty">没有匹配到相关角色，换个关键词或切回“全部”看看。</div>
+    </div>
+  </section>
+
+  <section id="play">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Gameplay Steps</span>
+        <h2>玩法步骤：从开局抽取到榜单冲刺</h2>
+        <p>明星奴隶系统的乐趣在于节奏可控：不必一次投入大量时间，也能通过合理规划获得成长。下面四个步骤构成了绝大多数玩家的日常循环。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>开局抽取与定线</h3>
+          <p>首次进入完成抽取后，系统会给出初始定位建议。先确定主力方向，再围绕方向补齐辅助角色，可以减少资源浪费。</p>
+        </article>
+        <article class="step">
+          <h3>日常培养与资源分配</h3>
+          <p>每日任务提供基础资源，优先投入主力角色的核心技能。避免平均分配，集中培养往往能更快打通关键关卡。</p>
+        </article>
+        <article class="step">
+          <h3>舞台挑战与阵容调整</h3>
+          <p>不同关卡对角色方向有偏好，根据机制替换一到两名成员即可。多看结算面板的扣分项，才是提升成绩的关键。</p>
+        </article>
+        <article class="step">
+          <h3>榜单复盘与进阶</h3>
+          <p>对照周榜配队思路，记录自己的效率变化。稳定完成每日循环后，再尝试高难挑战与隐藏事件，体验会更完整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Latest Updates</span>
+        <h2>动态资讯：系统更新与玩法观察</h2>
+        <p>这里记录近期玩法调整、活动节奏与角色平衡变化，帮助玩家快速掌握版本动向，合理规划接下来的培养计划。</p>
+      </div>
+      <div class="feed">
+        <article class="news">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季舞台赛季开启，舞台型角色收益上调</h3>
+          <p>本次赛季围绕高难度连续演出设计，舞台型角色的续航与连击收益得到小幅提升。建议提前储备体力，并调整辅助位配置。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>剧情关卡新增隐藏分支，镜头型角色迎来高光</h3>
+          <p>部分剧情关卡加入隐藏分支，需要特定镜头型角色触发。解锁后可获得专属道具，对后期培养路线有参考价值。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-20">2026-11-20</time>
+          <h3>每日任务结构精简，新手阶段体验更平滑</h3>
+          <p>每日任务数量减少但单次收益提高，新玩家不必为追进度而频繁上线。任务面板新增一键领取与进度提示，操作更直观。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>榜单增加配队分享，明星奴隶系统社区氛围升温</h3>
+          <p>周榜支持查看前段玩家的配队思路与关键技能顺序。玩家可参考他人方案做本地化调整，减少试错成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于明星奴隶系统的实用解答</h2>
+        <p>以下问题来自玩家反馈频率最高的疑问，点击问题即可展开查看。若仍有不清楚的地方，可以通过页面底部的入口提交。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">开局获得明星奴隶系统需要付费才能体验完整内容吗？<span class="arrow">›</span></button>
+          <div class="answer"><p>核心玩法与主要关卡均可免费体验。付费项目集中在外观与便利性，不影响数值平衡与关卡通关可能性，玩家可以按需选择。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">新手应该优先培养哪一类角色？<span class="arrow">›</span></button>
+          <div class="answer"><p>建议先以舞台型或镜头型作为主力，这两类角色在前中期关卡中适应性更好。确定方向后，再补充音乐型或话题型作为辅助，避免资源分散。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">每天需要投入多长时间比较合理？<span class="arrow">›</span></button>
+          <div class="answer"><p>完成每日任务大约需要八到十二分钟，周末可集中处理活动关卡。系统不设置强制在线时长，节奏可按个人安排调整。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">角色图鉴里的评分和推荐路线准确吗？<span class="arrow">›</span></button>
+          <div class="answer"><p>图鉴评分来自样本玩家的实测数据与版本更新记录，会随平衡调整同步刷新。推荐路线仅作参考，实际配队仍需结合自身角色池。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何参与榜单挑战与配队分享？<span class="arrow">›</span></button>
+          <div class="answer"><p>完成任意一次完整舞台挑战后即可解锁榜单入口。分享配队需要在结算页面选择生成图文卡片，内容会同步到个人主页，便于查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="join">
+    <div class="wrap">
+      <div class="share-panel">
+        <div>
+          <span class="badge" style="background:rgba(255,255,255,.16)">Join &amp; Share</span>
+          <h2>加入明星奴隶系统体验计划</h2>
+          <p>留下常用邮箱，我们会发送新版玩法指南、角色培养清单与赛季时间表。也可以直接复制页面链接，分享给同样喜欢明星互动玩法的朋友。</p>
+          <div class="share-actions">
+            <button type="button" id="copyLink">复制链接</button>
+            <button type="button" id="shareBtn">分享提示</button>
+            <button type="button" id="reportBtn">内容反馈</button>
+          </div>
+        </div>
+        <div>
+          <form class="form-row" id="joinForm" novalidate>
+            <input type="email" id="joinEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">提交</button>
+          </form>
+          <p class="form-note">提交后将用于发送玩法与活动信息，可随时取消订阅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于开局获得明星奴隶系统</h3>
+        <p>本站围绕开局获得明星奴隶系统这一娱乐互动主题，整理系统玩法、角色图鉴、版本资讯与常见问题，为玩家提供清晰可读的参考内容。所有内容均面向娱乐体验与学习交流。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">系统概览</a></li>
+          <li><a href="#roster">角色图鉴</a></li>
+          <li><a href="#play">玩法步骤</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#join">参与体验计划</a></li>
+          <li><a href="#join">内容反馈入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开局获得明星奴隶系统 · 娱乐互动内容参考站</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">感谢你的反馈。我们会对页面内容进行核对，帮助后续版本提升可读性与准确性。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var search = document.getElementById('rosterSearch');
+  var chips = document.getElementById('rosterChips');
+  var list = document.getElementById('rosterList');
+  var empty = document.getElementById('rosterEmpty');
+  var count = document.getElementById('resultCount');
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.person'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    count.textContent = '共显示 ' + visible + ' 位角色';
+    empty.style.display = visible === 0 ? 'block' : 'none';
+    toastReset('搜索完成，当前匹配 ' + visible + ' 位角色', true);
+  }
+
+  var toastTimer;
+  var toastEl = document.getElementById('toast');
+  function toastReset(msg, pass){
+    if(pass && !msg) return;
+    clearTimeout(toastTimer);
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  var lastToast = '';
+  function showToast(msg){
+    if(msg === lastToast) return;
+    lastToast = msg;
+    clearTimeout(toastTimer);
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+      lastToast = '';
+    }, 2200);
+  }
+
+  search.addEventListener('input', applyFilter);
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    activeCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 3. 点赞与收藏 */
+  list.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var num = like.querySelector('b');
+      var val = parseInt(num.textContent, 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        num.textContent = val - 1;
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        num.textContent = val + 1;
+        showToast('已点赞，感谢支持');
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '★' : '☆';
+      fav.setAttribute('aria-label', on ? '已收藏，点击取消' : '点击收藏');
+      showToast(on ? '已收藏该角色' : '已取消收藏');
+    }
+  });
+
+  /* 4. FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.parentElement;
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 5. 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 6. 分享提示 / 反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享提示', '你可以将当前页面链接发送给朋友，或使用截屏保存角色图鉴与玩法步骤，方便随时对照查看。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '已记录你的反馈意向。我们会对角色图鉴与玩法说明进行复核，持续优化内容准确性。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 7. 加入表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      showToast('请输入有效的邮箱地址');
+      joinEmail.focus();
+      return;
+    }
+    joinEmail.value = '';
+    showToast('提交成功，指南将发送至你的邮箱');
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 9. 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"开局获得明星奴隶系统",
+  "alternateName":"明星奴隶系统娱乐互动平台",
+  "url":"https://example.com/",
+  "description":"开局获得明星奴隶系统是一套娱乐向明星互动玩法与资讯展示平台，提供系统玩法解析、角色图鉴、每日任务与榜单追踪。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"开局获得明星奴隶系统"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
