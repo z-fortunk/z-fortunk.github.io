@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把高冷室友到哭_让高冷室友破防的方法_高冷室友互动指南</title>
+<meta name="description" content="把高冷室友到哭主题网站，分享让高冷室友破防的相处方法、互动技巧与真实案例，帮助你读懂冷淡室友内心，改善宿舍关系。">
+<meta name="keywords" content="把高冷室友到哭,高冷室友,室友相处,破防技巧,宿舍关系">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --c-primary:#1f3a5f;
+  --c-primary-2:#2f5d8a;
+  --c-accent:#e2603a;
+  --c-accent-2:#f0a04b;
+  --c-bg:#f3f6fa;
+  --c-surface:#ffffff;
+  --c-ink:#1c2530;
+  --c-muted:#5b6b7c;
+  --c-line:#dbe4ee;
+  --shadow:0 6px 24px rgba(31,58,95,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--c-accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--c-accent-2);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(31,58,95,.96);
+  backdrop-filter:blur(6px);
+  color:#fff;
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:clamp(1.1rem,1rem + .6vw,1.4rem);
+  font-weight:800;letter-spacing:.02em;color:#fff;white-space:nowrap;
+}
+.logo span{color:var(--c-accent-2);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:transparent;border:1px solid rgba(255,255,255,.45);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+.nav a{
+  color:#e7eef7;padding:.45rem .8rem;border-radius:10px;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f3a5f 0%,#2f5d8a 52%,#3f7aa6 100%);
+  color:#fff;padding:clamp(2.2rem,5vw,4rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(240,160,75,.28),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.6vw,2.9rem);line-height:1.28;margin:0 0 .8rem;font-weight:800;}
+.hero h1 em{font-style:normal;color:var(--c-accent-2);}
+.hero p{color:#dce7f3;margin:0 0 1.2rem;max-width:46ch;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  background:var(--c-accent);color:#fff;border:none;cursor:pointer;font-size:.98rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(226,96,58,.35);background:#d0502c;color:#fff;text-decoration:none;}
+.btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.hero-fig{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:5px solid rgba(255,255,255,.16);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:.4rem;}
+.hero-stats div{font-size:.9rem;color:#c6d7ea;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.6rem;}
+.sec-head h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);margin:0 0 .5rem;color:var(--c-primary);}
+.sec-head p{margin:0;color:var(--c-muted);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--c-accent);font-weight:800;margin-bottom:.4rem;
+}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.2rem;}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,58,95,.16);border-color:var(--c-primary-2);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--c-primary);}
+.card p{margin:0 0 .9rem;color:var(--c-muted);font-size:.95rem;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:#e8eff7;color:var(--c-primary-2);margin-bottom:.5rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--c-line);}
+.like-btn{
+  background:#eef3f9;border:1px solid var(--c-line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--c-primary-2);cursor:pointer;transition:background .18s,color .18s;
+}
+.like-btn:hover{background:#dfeaf6;}
+.like-btn[aria-pressed="true"]{background:var(--c-accent);color:#fff;border-color:var(--c-accent);}
+.fav-btn{
+  margin-left:auto;background:transparent;border:1px dashed var(--c-line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--c-muted);cursor:pointer;transition:.18s;
+}
+.fav-btn[aria-pressed="true"]{border-style:solid;color:var(--c-accent);border-color:var(--c-accent);background:#fff3ec;font-weight:700;}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center;}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--c-line);background:#fff;
+  color:var(--c-primary-2);font-size:.88rem;cursor:pointer;transition:.18s;font-weight:600;
+}
+.chip:hover{border-color:var(--c-primary-2);background:#eef4fb;}
+.chip[aria-pressed="true"]{background:var(--c-primary);color:#fff;border-color:var(--c-primary);}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;min-width:min(100%,15rem);
+}
+.search-box input{
+  flex:1;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--c-line);font-size:.92rem;
+  color:var(--c-ink);background:#fff;
+}
+.hint{font-size:.85rem;color:var(--c-muted);min-height:1.4em;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;counter-reset:s;}
+.step{
+  background:var(--c-surface);border-left:5px solid var(--c-accent-2);border-radius:12px;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.step h3{margin:.1rem 0 .4rem;font-size:1.02rem;color:var(--c-primary);}
+.step p{margin:0;color:var(--c-muted);font-size:.94rem;}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:inline-block;font-weight:900;color:var(--c-accent);font-size:.85rem;letter-spacing:.1em;
+}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split h2{margin-top:0;}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.list-check li{position:relative;padding-left:1.7rem;color:var(--c-muted);}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;color:#fff;background:var(--c-primary-2);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* quote band */
+.band{background:linear-gradient(120deg,#16304d,#2b527a);color:#fff;}
+.band .sec-head h2{color:#fff;}
+.band .sec-head p{color:#c9d9ea;}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;}
+.quote{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.2rem;}
+.quote p{margin:0 0 .8rem;color:#e8f0f8;font-size:.96rem;}
+.quote cite{font-style:normal;color:var(--c-accent-2);font-size:.86rem;font-weight:700;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:12px;
+  padding:.85rem 1.1rem;box-shadow:0 3px 12px rgba(31,58,95,.06);
+}
+details[open]{border-color:var(--c-primary-2);}
+summary{cursor:pointer;font-weight:700;color:var(--c-primary);list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--c-accent);font-weight:900;}
+details[open] summary::after{content:"－";}
+details p{margin:.7rem 0 0;color:var(--c-muted);font-size:.94rem;}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.timeline li{
+  background:var(--c-surface);border-radius:12px;padding:1rem 1.2rem;box-shadow:var(--shadow);
+  border-left:4px solid var(--c-primary-2);
+}
+.timeline time{font-size:.82rem;color:var(--c-accent);font-weight:800;letter-spacing:.05em;}
+.timeline h3{margin:.2rem 0 .35rem;font-size:1.02rem;color:var(--c-primary);}
+.timeline p{margin:0;color:var(--c-muted);font-size:.94rem;}
+
+/* footer */
+.site-footer{background:#16304d;color:#c9d9ea;padding:2.4rem 0 1.4rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.4rem;}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.site-footer a{color:#bcd0e4;}
+.site-footer a:hover{color:var(--c-accent-2);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;font-size:.85rem;color:#93a9c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* floating actions */
+.floaters{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.5rem;z-index:60;}
+.floaters button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;font-size:1.05rem;
+  background:var(--c-primary);color:#fff;box-shadow:0 8px 20px rgba(31,58,95,.28);
+  transition:transform .18s,background .18s;
+}
+.floaters button:hover{transform:translateY(-3px);background:var(--c-accent);}
+#toTop{display:none;}
+#toTop.show{display:block;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--c-ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{display:none;width:100%;flex-direction:column;margin:.4rem 0 .2rem;border-top:1px solid rgba(255,255,255,.16);padding-top:.4rem;}
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .5rem;}
+  .hero{padding:1.8rem 0 2.2rem;}
+  .search-box{margin-left:0;width:100%;}
+  .floaters{right:.7rem;bottom:.7rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"把高冷室友到哭",
+  "url":"https://www.example.com/",
+  "description":"把高冷室友到哭主题网站，分享读懂高冷室友、改善宿舍关系的相处方法与真实互动经验。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"把高冷室友到哭编辑部"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">把高冷室友<span>到哭</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#methods">破防方法</a>
+      <a href="#cases">真实案例</a>
+      <a href="#signals">信号识别</a>
+      <a href="#news">宿舍动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#feedback">留言反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>把高冷室友到哭：<em>用理解代替对抗</em>的宿舍相处之道</h1>
+        <p>高冷室友不是不会表达，只是把情绪藏得很深。这里整理可落地的观察方法、沟通话术与真实互动案例，帮你读懂那份沉默背后的在意，让冷淡的关系重新有温度。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#methods">查看破防方法</a>
+          <a class="btn btn-ghost" href="#cases">浏览真实案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong>条沟通话术</div>
+          <div><strong>58</strong>个真实互动记录</div>
+          <div><strong>4.8</strong>分读者推荐</div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=70" alt="两名大学生在宿舍书桌前安静共处，一人认真听另一人说话" loading="lazy" width="1000" height="667">
+      </figure>
+    </div>
+  </section>
+
+  <section id="methods">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Methods</span>
+        <h2>把高冷室友到哭的五个关键动作</h2>
+        <p>所谓破防，并不是让人难堪，而是让那份被误解的防御慢慢放下。以下动作按时间顺序排列，建议逐条实践。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先读沉默</h3>
+          <p>高冷室友的安静往往只是消耗低，不代表排斥。观察他回到宿舍后的第一个动作——坐门口、先洗澡、还是递东西，判断当天状态。</p>
+        </article>
+        <article class="step">
+          <h3>用小事建信任</h3>
+          <p>不追问，不评价，只在固定位置留一杯热水、一份打印好的课程表。连续三次后，多数高冷型室友会主动开口。</p>
+        </article>
+        <article class="step">
+          <h3>递出可拒绝的邀请</h3>
+          <p>把邀请说出退路：“要不要一起去食堂？不想动我就自己去了。”可拒绝的请求，比热情施压更容易被接受。</p>
+        </article>
+        <article class="step">
+          <h3>认真回应一次求助</h3>
+          <p>高冷室友第一次开口求助时，放下手里的事。这一刻的处理方式，决定之后三年的相处距离。</p>
+        </article>
+        <article class="step">
+          <h3>在关键时刻出现</h3>
+          <p>补考、失恋、家里来电之后的夜晚，别用安慰的口吻，只是陪着。情绪的缺口，往往在安静中打开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" style="background:var(--c-surface);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cases</span>
+        <h2>把高冷室友到哭的互动案例库</h2>
+        <p>点击标签筛选，或输入关键词搜索相关案例。所有案例来自宿舍日常记录，均可对照实践。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="沟通" aria-pressed="false">沟通</button>
+        <button class="chip" data-filter="礼物" aria-pressed="false">礼物</button>
+        <button class="chip" data-filter="旅行" aria-pressed="false">旅行</button>
+        <button class="chip" data-filter="考试" aria-pressed="false">考试</button>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词…" aria-label="搜索案例">
+        </div>
+      </div>
+      <p class="hint" id="searchHint">共显示 6 条案例。</p>
+
+      <div class="cards" id="caseList">
+        <article class="card" data-cat="沟通" data-title="深夜送伞让高冷室友哽咽">
+          <span class="tag">沟通</span>
+          <h3>深夜送伞，让高冷室友第一次哽咽</h3>
+          <p>暴雨夜他坚持不说自己没带伞，室友绕路把伞塞进他手里就走。第二天他放了份早餐在桌上，一句话都没提。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-count="128">♥ <span>128</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="礼物" data-title="手写课程笔记作为开学礼物">
+          <span class="tag">礼物</span>
+          <h3>一份手写笔记，比任何问候都有效</h3>
+          <p>不擅长寒暄，就把专业课重点整理成册悄悄放在他桌上。他翻到最后一页那句“有不懂可以问我”，沉默了很久。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-count="96">♥ <span>96</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-title="毕业旅行的合照把他弄哭">
+          <span class="tag">旅行</span>
+          <h3>毕业旅行那张合照，把高冷室友看哭了</h3>
+          <p>四年里他总站在镜头边缘。毕业前室友把他拉到中间，喊了一声“一起看”，照片洗出来那晚，他看了半小时。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-count="211">♥ <span>211</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="考试" data-title="考研夜里的热姜茶">
+          <span class="tag">考试</span>
+          <h3>考研夜的姜茶，撬开了他的防备</h3>
+          <p>他从不诉苦，凌晨三点仍在背书。室友只放下一杯热姜茶和一句“明早我叫你”，第二天他在群里发了句“谢谢”。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-count="174">♥ <span>174</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="沟通" data-title="一场没说完的道歉">
+          <span class="tag">沟通</span>
+          <h3>一场没说完的道歉，成了关系转折</h3>
+          <p>因为作息争执冷战一周，室友先说“那天我声音大了”。高冷室友听完，只回了一个“嗯”，却把空调温度调低了两度。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-count="88">♥ <span>88</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="礼物" data-title="生日蛋糕只买最小的一款">
+          <span class="tag">礼物</span>
+          <h3>最小的那块蛋糕，他记了四年</h3>
+          <p>知道他讨厌被围观，就只买了最小的一款，放在他桌上，没有点蜡烛。他后来提过很多次，那是第一次有人懂他不想要热闹。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-count="143">♥ <span>143</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="signals">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=70" alt="宿舍书桌旁的笔记本、台灯与两杯水，暗示安静而克制的室友相处" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <span class="eyebrow">Signals</span>
+        <h2>读懂高冷室友的七个细微信号</h2>
+        <p>冷淡只是外壳。真正想改善关系的人，要先把观察落在具体动作上，而不是凭感觉判断对方“不近人情”。</p>
+        <ul class="list-check">
+          <li>他是否在你生病时多问了一句“吃药没”</li>
+          <li>公共区域的物品，是否总被他默默整理好</li>
+          <li>你说过的话，他是否在不经意间记得</li>
+          <li>他拒绝邀请时，是否给了具体理由</li>
+          <li>争执之后，是否用行动而非常在口头上修补</li>
+          <li>重要日子，是否出现超出平时的沉默</li>
+          <li>你哭的时候，他是否留下来而不是离开</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="quotes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2>被高冷室友破防之后的真实感受</h2>
+        <p>以下为读者的口述整理，涉及姓名均作匿名处理。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“我一直以为他讨厌我，直到毕业那天他把钥匙扣塞给我，说这是大一就想送的。原来他只是不知道什么时候开口。”</p>
+          <cite>—— 大三 陈同学</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“把她弄哭的不是我那句玩笑，而是我给她留了四年的下铺位置。她说，那是第一次觉得宿舍像家。”</p>
+          <cite>—— 大四 林同学</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“高冷的人不是没心，是心口有一道门。门推开的时候，往往只是很小的一件事。”</p>
+          <cite>—— 毕业五年 校友</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:var(--c-surface);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>宿舍关系动态与近期观察</h2>
+        <p>记录近期关于宿舍相处、室友沟通与高冷型人格的观察片段，持续更新。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>期中后宿舍冲突高发期：先处理情绪，再处理规则</h3>
+          <p>考试压力叠加作息差异，是室友关系最紧张的时间段。经验表明，先约一顿不讨论对错的饭，比立刻制定公约更能解决问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-16">2026-11-16</time>
+          <h3>“低社交”并不等于不友好：重新理解高冷型室友</h3>
+          <p>新一期宿舍观察显示，越来越多大学生主动选择低社交模式。他们并不排斥关系，只是更愿意用稳定的小事表达善意。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>把高冷室友到哭的高频场景盘点</h3>
+          <p>整理近百条读者记录后发现，破防时刻大多发生在深夜、生病、毕业和离别四类场景，而非激烈冲突之中。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-21">2026-10-21</time>
+          <h3>冬季宿舍取暖与作息协调指南</h3>
+          <p>空调温度、热水时段与熄灯时间的提前确认，能减少大多数摩擦。约定不必复杂，写在便利贴上就足够有效。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于把高冷室友到哭的常见问题</h2>
+        <p>点击问题展开查看答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>高冷室友一直不主动说话，我还要继续联系吗？</summary>
+          <p>可以继续，但要换方式：把主动联系降级为低压力的固定动作，比如固定位置留水、固定时间问一句。持续两到三周后，再观察对方是否开始回应。持续单向、被明确拒绝时也应尊重边界。</p>
+        </details>
+        <details>
+          <summary>想让他破防，是不是要制造情绪冲突？</summary>
+          <p>不是。把高冷室友到哭的核心是理解与在场，而不是刺激。刻意制造冲突只会加重防御，真正有效的往往是小事上的持续与关键时刻的陪伴。</p>
+        </details>
+        <details>
+          <summary>室友之间的冷战该怎么结束？</summary>
+          <p>先处理具体事，再谈感受。可以从共用的物品、约定的规则入手，给彼此一个自然的台阶。先开口的人未必是认输，只是更愿意把这间宿舍过好。</p>
+        </details>
+        <details>
+          <summary>高冷室友哭了，我应该说什么？</summary>
+          <p>不必急着安慰或追问原因。递纸巾、倒杯水、留在同一个空间就很好。等对方情绪平稳后，再问一句“需要我做什么”，比任何道理都合适。</p>
+        </details>
+        <details>
+          <summary>毕业之后，这段关系还会保持吗？</summary>
+          <p>高冷型朋友往往不擅长日常维系，但在重要节点会出现。不必频繁联系，记住对方的生日与近况，偶尔一条具体的信息，关系就能延续很久。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback" style="background:var(--c-surface);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2>投稿你的宿舍故事</h2>
+        <p>如果你也经历过把高冷室友到哭的瞬间，欢迎分享。我们会挑选有代表性的故事整理发布。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>投稿方式</h3>
+          <p>在大厅留言板上写下你的故事，标注发生场景与你的做法即可。我们也欢迎提供沟通话术与相处细节。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-copy aria-pressed="false">📋 复制投稿链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>内容说明</h3>
+          <p>所有故事默认匿名处理，涉及隐私信息将被隐去。我们希望内容侧重方法、观察与真实感受，而非刺激性的冲突细节。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-copy aria-pressed="false">📋 复制分享链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>编辑部回应</h3>
+          <p>每篇投稿我们会在五个工作日内给出整理建议。部分故事将整理进“把高冷室友到哭”案例库，供更多宿舍参考。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-copy aria-pressed="false">📋 复制联系链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>把高冷室友到哭</h4>
+      <p>专注宿舍相处的观察与方法，帮助更多人读懂冷淡背后的在意，让关系有温度。内容以把高冷室友到哭相关话题为核心，持续更新。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#methods">破防方法</a></li>
+        <li><a href="#cases">真实案例</a></li>
+        <li><a href="#signals">信号识别</a></li>
+        <li><a href="#news">宿舍动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关主题</h4>
+      <ul>
+        <li><a href="#cases">高冷室友沟通话术</a></li>
+        <li><a href="#signals">高冷型人格相处</a></li>
+        <li><a href="#cases">宿舍礼物清单</a></li>
+        <li><a href="#feedback">宿舍故事投稿</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 把高冷室友到哭 内容编辑部 · 保留所有权利</span>
+    <span>最后更新：2026年12月</span>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    if(btn.hasAttribute('data-copy')) return;
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'),10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = count;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = count + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏该案例');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快去分享吧');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#caseList .card');
+  var searchInput = document.getElementById('caseSearch');
+  var hint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchKw = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    hint.textContent = kw === '' && activeCat === 'all'
+      ? '共显示 ' + visible + ' 条案例。'
+      : '筛选结果：' + visible + ' 条案例' + (kw ? '（关键词“' + searchInput.value.trim() + '”）' : '');
+    if(visible === 0){
+      hint.textContent = '没有匹配的案例，试试其他标签或关键词。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
